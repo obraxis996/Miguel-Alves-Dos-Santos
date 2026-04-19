@@ -1,0 +1,55 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+.header {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    background: #ddd;
+    padding: 10px;
+}
+
+
+.tab {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    background: #bbb;
+}
+
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    flex: 1;
+}
+
+
+.box {
+    flex: 1 1 calc(50% - 10px);
+    background: #2196F3;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
